@@ -1,0 +1,129 @@
+<?xml version="1.0"?>
+<Patch>
+    <TitleID>
+        <ID>CUSA01557</ID>
+    </TitleID>
+    <Metadata Title="60FPS" Name="60FPS" AppVer="01.03" AppElf="eboot.bin" isEnabled="true">
+        <PatchList>
+            <Line Type="bytes" Address="0x01202ea0" Value="b93c000000eb5d"/>
+            <Line Type="bytes" Address="0x01202f01" Value="eb9d"/>
+            <Line Type="bytes" Address="0x01205e91" Value="9090909090"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="FixLogic1" Name="Fix30FrameLogic Pt.1" AppVer="01.03" AppElf="eboot.bin" isEnabled="true">
+        <PatchList>
+            <Line Type="bytes" Address="0x00b7f147" Value="8988883c"/>
+            <Line Type="bytes" Address="0x00b7f569" Value="8988883c"/>
+            <Line Type="bytes" Address="0x00c67155" Value="8988883c"/>
+            <Line Type="bytes" Address="0x00c67d4f" Value="8988883c"/>
+            <Line Type="bytes" Address="0x00c68a9b" Value="8988883c"/>
+            <Line Type="bytes" Address="0x00f5f447" Value="8988883c"/>
+            <Line Type="bytes" Address="0x00f5f87f" Value="8988883c"/>
+            <Line Type="bytes" Address="0x00f7a972" Value="8988883c"/>
+            <Line Type="bytes" Address="0x00fa44cf" Value="8988883c"/>
+            <Line Type="bytes" Address="0x00fcce14" Value="8988883c"/>
+            <Line Type="bytes" Address="0x01412fb0" Value="8988883c"/>
+            <Line Type="bytes" Address="0x01428800" Value="8988883c"/>
+            <Line Type="bytes" Address="0x01428830" Value="8988883c"/>
+            <Line Type="bytes" Address="0x0142ba78" Value="8988883c"/>
+            <Line Type="bytes" Address="0x0142baf8" Value="8988883c"/>
+            <Line Type="bytes" Address="0x0142d664" Value="8988883c"/>
+            <Line Type="bytes" Address="0x01465094" Value="8988883c"/>
+            <Line Type="bytes" Address="0x0146509c" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014b6c54" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014b6f18" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014b847c" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014b9980" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014bb30c" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014bcc24" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014c2b84" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014c3664" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014c9c44" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014c9c74" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014c9ca0" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014ca7b4" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014ca8b8" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014cc268" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014ce470" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014d3720" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014d409c" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014d4100" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014d415c" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014d4190" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014d4284" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014d42f4" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014d43b8" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014d48d8" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014d492c" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014d49b0" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014d4a4c" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014d4d54" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014d4e30" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014d5d38" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014d5ec4" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014d5eec" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014d6e48" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014d73ec" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014d76e8" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014d79f4" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014d7a08" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014d7a0c" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014d7a78" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014d7a8c" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014da080" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014da23c" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014da270" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014da2ec" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014da7f0" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014da904" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014da908" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014daf9c" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014db0c0" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014dba80" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014dbb68" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014dbe60" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014dbf28" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014dd6d0" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014de644" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014de810" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014de838" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014df614" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014e0d94" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014e1b84" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014e367c" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014e6fb8" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014f0564" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014f0574" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014f057c" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014f0584" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014f058c" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014f0594" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014f059c" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014f05ac" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014f613c" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014f7bdc" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014fd914" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014fd95c" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014fd964" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014fd9e4" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014fdbc4" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014fdbc8" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014fdbcc" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014fdbd0" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014fdbd4" Value="8988883c"/>
+            <Line Type="bytes" Address="0x014fdbe4" Value="8988883c"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="SkipUnion" Name="SkipUnion ~Emulator Only~" AppVer="01.03" AppElf="eboot.bin" isEnabled="true">
+        <PatchList>
+            <Line Type="bytes" Address="0x00fda38c" Value="e91c01000090909090909090909090909090909090909090909090909090909090909090"/>
+            <Line Type="bytes" Address="0x00fda3dc" Value="e9be00000000"/>
+            <Line Type="bytes" Address="0x00fda690" Value="909090909090"/>
+        </PatchList>
+    </Metadata>
+    <Metadata Title="SkipMovie" Name="SkipMovie ~Emulator Only~" AppVer="01.03" AppElf="eboot.bin" isEnabled="false">
+        <PatchList>
+            <Line Type="bytes" Address="0x00FDA1F5" Value="31C0909090"/>
+        </PatchList>
+    </Metadata>
+</Patch>
